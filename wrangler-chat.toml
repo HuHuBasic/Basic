@@ -1,0 +1,7 @@
+name = "basic-chatting"
+main = "cloudflare-worker-vm-self-contained.js"
+compatibility_date = "2025-01-01"
+routes = [
+  { pattern = "basichu.de5.net/chat", zone_id = "81fba2417e5e31e1e6e43e984a3af2ab" },
+  { pattern = "basichu.de5.net/chat/*", zone_id = "81fba2417e5e31e1e6e43e984a3af2ab" }
+]
